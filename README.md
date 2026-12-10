@@ -27,3 +27,6 @@
 - [AgentCore Memory Session Manager](https://strandsagents.com/docs/integrations/session-managers/agentcore-memory/)
 - [AgentCore Harness Skills](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-skills.html)
 - [AgentcCore Registry record types](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-supported-record-types.html)
+- [Token-Oriented Object Notation (TOON)](https://github.com/toon-format/toon)
+- [Prompt caching for faster model inference](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html)
+- [Strands SDK SummarizingConversationManager](https://strandsagents.com/docs/api/python/strands.agent.conversation_manager.summarizing_conversation_manager/#strands.agent.conversation_manager.summarizing_conversation_manager.SummarizingConversationManager)
