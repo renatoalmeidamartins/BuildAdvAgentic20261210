@@ -19,3 +19,11 @@
     - [State management in multi-agent sessions](https://strandsagents.com/docs/user-guide/sdk/agents/session-management/#multi-agent-sessions)
 - [Organizing Agents’ memory at scale: Namespace design patterns in AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/organizing-agents-memory-at-scale-namespace-design-patterns-in-agentcore-memory/)
 - [Specify long-term memory organization with namespaces](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/specify-long-term-memory-organization.html)
+- [Strands agent class](https://strandsagents.com/docs/api/python/strands.agent.agent/), pay attention to this parameters: 
+    - session_manager
+    - memory_manager
+    - conversation_manager
+    - invocation_state (used in the call)
+- [AgentCore Memory Session Manager](https://strandsagents.com/docs/integrations/session-managers/agentcore-memory/)
+- [AgentCore Harness Skills](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/harness-skills.html)
+- [AgentcCore Registry record types](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/registry-supported-record-types.html)
