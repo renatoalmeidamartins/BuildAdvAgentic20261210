@@ -1,5 +1,6 @@
 # BuildAdvAgentic20261210
 ## Access to labs, course materials and survey
+- Access to the survey is throubh [MyClass](https://myclass.skillbuilder.aws). Go to the "Past classes" section, and the "Evaluation survey" button will be there.
 - [Labs and courseware](https://us-east-1.student.classrooms.aws.training/class/ilt%23gbFnUi2WUR335wroSpgxeE)
 ## Course links
 - Bedrock's documentation on how to [Design a prompt](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html)
